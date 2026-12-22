@@ -1,1 +1,11 @@
-
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+numpy
+scikit-learn
+onnx
+onnxruntime
+streamlit
+pillow
