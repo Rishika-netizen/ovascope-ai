@@ -73,12 +73,11 @@ ovascope-ai/
 │   ├── baseline_predictions.png
 │   └── failure_analysis.png
 ├── notebooks/
-│   └── ovascope_training.ipynb
+│   └── ovascope_ai.ipynb
 ├── src/
 │   ├── dataset.py
-│   ├── train_seg.py
-│   └── export_onnx.py
+│   ├── export_onnx.py
+│   └── train_seg.py
 ├── app.py
-├── ovascope_unetpp_v3.onnx
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
